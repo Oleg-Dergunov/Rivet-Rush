@@ -30,7 +30,7 @@ public class BlueprintBoard : MonoBehaviour
         blueprints.Clear();
         int count = Mathf.Min(blueprintCount, Capacity);
         for (int i = 0; i < count; i++)
-            blueprints.Add(Generate(i));
+            blueprints.Add(Generate(i, i > 0));
         initialized = true;
         Redraw(null);
     }
@@ -112,21 +112,22 @@ public class BlueprintBoard : MonoBehaviour
         return !next.HasValue || next.Value.Fits(bp[tray.Count]);
     }
 
-    List<ChipColor> Generate(int replacingIndex)
+    List<ChipColor> Generate(int replacingIndex, bool forceMissingColors = true)
     {
-        List<ChipColor> bp = GenerateRandom(replacingIndex);
+        List<ChipColor> bp = GenerateRandom(replacingIndex, forceMissingColors);
         for (int attempt = 0; attempt < 50 && Clashes(bp, replacingIndex); attempt++)
-            bp = GenerateRandom(replacingIndex);
+            bp = GenerateRandom(replacingIndex, forceMissingColors);
         return bp;
     }
 
-    List<ChipColor> GenerateRandom(int replacingIndex)
+    List<ChipColor> GenerateRandom(int replacingIndex, bool forceMissingColors)
     {
         int length = Random.Range(minLength, maxLength + 1);
         var bp = new List<ChipColor>(length);
 
-        for (int c = 0; c < colorsInPlay && bp.Count < length; c++)
-            if (!UsedElsewhere((ChipColor)c, replacingIndex)) bp.Add((ChipColor)c);
+        if (forceMissingColors)
+            for (int c = 0; c < colorsInPlay && bp.Count < length; c++)
+                if (!UsedElsewhere((ChipColor)c, replacingIndex)) bp.Add((ChipColor)c);
 
         while (bp.Count < length)
             bp.Add((ChipColor)Random.Range(0, colorsInPlay));
@@ -154,7 +155,6 @@ public class BlueprintBoard : MonoBehaviour
             if (longer[k] != shorter[k]) return false;
         return true;
     }
-
 
     bool UsedElsewhere(ChipColor c, int skipIndex)
     {
