@@ -40,10 +40,13 @@ public class Menus : MonoBehaviour
     [SerializeField] int maxNameLength = 8;
     [SerializeField] string defaultName = "RIVET";
 
+    const string SeenHowToKey = "RivetRush.SeenHowTo";
+
     GameObject[] allPanels;
     GameObject current;
     GameObject howToReturn;
     bool howToPausedGame;
+    bool playAfterHowTo;
     float gameOverShownAt;
 
     void Awake()
@@ -108,6 +111,12 @@ public class Menus : MonoBehaviour
             game.Restart();
             return;
         }
+        if (PlayerPrefs.GetInt(SeenHowToKey, 0) == 0)
+        {
+            playAfterHowTo = true;
+            ShowHowTo();
+            return;
+        }
         Show(null);
         game.StartGame();
     }
@@ -130,10 +139,19 @@ public class Menus : MonoBehaviour
 
         Show(howToPanel);
         if (howToScroll) howToScroll.verticalNormalizedPosition = 1f;
+
+        PlayerPrefs.SetInt(SeenHowToKey, 1);
+        PlayerPrefs.Save();
     }
 
     public void CloseHowTo()
     {
+        if (playAfterHowTo)
+        {
+            playAfterHowTo = false;
+            Play();
+            return;
+        }
         if (howToPausedGame)
         {
             howToPausedGame = false;
