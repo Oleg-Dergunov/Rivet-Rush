@@ -73,8 +73,8 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 16
       m_Height: 16
-      m_HorizontalBearingX: -8
-      m_HorizontalBearingY: 8
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 16
       m_HorizontalAdvance: 16
     m_GlyphRect:
       m_X: 0
@@ -89,8 +89,8 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 16
       m_Height: 16
-      m_HorizontalBearingX: -8
-      m_HorizontalBearingY: 8
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 16
       m_HorizontalAdvance: 16
     m_GlyphRect:
       m_X: 16
@@ -105,8 +105,8 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 16
       m_Height: 16
-      m_HorizontalBearingX: -8
-      m_HorizontalBearingY: 8
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 16
       m_HorizontalAdvance: 16
     m_GlyphRect:
       m_X: 32
@@ -121,8 +121,8 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 16
       m_Height: 16
-      m_HorizontalBearingX: -8
-      m_HorizontalBearingY: 8
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 16
       m_HorizontalAdvance: 16
     m_GlyphRect:
       m_X: 48
@@ -137,8 +137,8 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 16
       m_Height: 16
-      m_HorizontalBearingX: -8
-      m_HorizontalBearingY: 8
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 16
       m_HorizontalAdvance: 16
     m_GlyphRect:
       m_X: 64
@@ -153,8 +153,8 @@ MonoBehaviour:
     m_Metrics:
       m_Width: 16
       m_Height: 16
-      m_HorizontalBearingX: -8
-      m_HorizontalBearingY: 8
+      m_HorizontalBearingX: 0
+      m_HorizontalBearingY: 16
       m_HorizontalAdvance: 16
     m_GlyphRect:
       m_X: 80
@@ -166,7 +166,8 @@ MonoBehaviour:
     m_ClassDefinitionType: 0
     sprite: {fileID: -88540882, guid: 2127491437534a140b66e5c1fd7c2b57, type: 3}
   spriteInfoList: []
-  fallbackSpriteAssets: []
+  fallbackSpriteAssets:
+  - {fileID: 11400000, guid: 7273a2c0cc5af474898df21e62412cee, type: 2}
 --- !u!21 &2578205647156385410
 Material:
   serializedVersion: 8

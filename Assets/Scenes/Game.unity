@@ -4346,17 +4346,20 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   m_text: "<color=#3B5DC9>Controls:</color>\r\n\"Space\" key, a mouse click, or a
-    screen tap \r\n\r\n<color=#3B5DC9>The goal:</color>\r\nComplete blueprints from
-    the board(s) above, using chips in front of <color=#3B5DC9>Rivet</color>.\r\n\r\n<color=#3B5DC9>Chips:</color>\r\n<align=center><size=250%><sprite
-    name=\"ChipRed\"> <sprite name=\"ChipBlue\"> <sprite name=\"ChipGreen\"></size></align>\r\n\r\n\r\nColoured
+    screen tap \r\n\r\n<color=#3B5DC9>The goal:</color>\r\n\r\n<align=center><size=400%><sprite
+    name=\"blueprintBoard\"></size></align>\r\n\r\n\r\n\r\nComplete <color=#3B5DC9>blueprints</color>
+    from the <color=#3B5DC9>board(s)</color> above, using <color=#3B5DC9>chips</color>
+    in front of <color=#3B5DC9>Rivet</color>.\r\n\r\n<color=#3B5DC9>Chips:</color>\r\n\r\n<align=center><size=250%><sprite
+    name=\"ChipRed\"> <sprite name=\"ChipBlue\"> <sprite name=\"ChipGreen\"></size></align>\r\n\r\nColoured
     chips: <color=#3B5DC9>red, blue</color>, and <color=#3B5DC9>green</color>, are
-    used to complete blueprints.\r\n<align=center><size=250%><sprite name=\"ChipYellow\"></size></align>\r\n\r\n\r\n<color=#3B5DC9>Yellow</color>
-    chips are added to the mix later on.\r\n<align=center><size=250%><sprite name=\"ChipBurnt\"></size></align>\r\n\r\n\r\n<color=#3B5DC9>Burnt
-    chip.</color> This is junk that takes up space on your belt. Interact with it
-    to destroy it. If your tray is empty, this action is free; however, if there
-    are already chips on the tray, attempting to destroy a burnt chip will count
-    as a mistake.\r\n<align=center><size=250%><sprite name=\"ChipRainbow\"></size></align>\r\n\r\n\r\n<color=#3B5DC9>Rainbow
-    chip</color> can act as a substitute for a chip of any colour.\r\n\r\n<color=#3B5DC9>Rules:</color>\r\n\r\nThe
+    used to complete blueprints.\r\n\r\n<align=center><size=250%><sprite name=\"ChipYellow\"></size></align>\r\n\r\n<color=#3B5DC9>Yellow</color>
+    chips are added to the mix later on.\r\n\r\n<align=center><size=250%><sprite
+    name=\"ChipBurnt\"></size></align>\r\n\r\n<color=#3B5DC9>Burnt chip.</color>
+    This is junk that takes up space on your belt. Interact with it to destroy it.
+    If your tray is empty, this action is free; however, if there are already chips
+    on the tray, attempting to destroy a burnt chip will count as a mistake.\r\n\r\n<align=center><size=250%><sprite
+    name=\"ChipRainbow\"></size></align>\r\n\r\n<color=#3B5DC9>Rainbow chip</color>
+    can act as a substitute for a chip of any colour.\r\n\r\n<color=#3B5DC9>Rules:</color>\r\n\r\nThe
     main character, an assembly robot named Rivet, can interact with the chips on
     the conveyor belt directly in front of him.\r\n\r\nPress the button when the
     desired chip reaches the pickup zone in front of Rivet.\r\n\r\nKeep an eye on
@@ -5164,7 +5167,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 771875925}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.06888554
+  m_Size: 0.06528764
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
