@@ -21,6 +21,7 @@ public class Menus : MonoBehaviour
 
     [Header("Main")]
     [SerializeField] GameObject exitButton;
+    [SerializeField] GameObject rulesButton;
 
     [Header("Records")]
     [SerializeField, Range(1, 10)] int recordsCount = 10;
@@ -29,6 +30,7 @@ public class Menus : MonoBehaviour
 
     [Header("How to play")]
     [SerializeField] ScrollRect howToScroll;
+    [SerializeField] TMP_Text howToCloseLabel;
 
     [Header("Game over")]
     [SerializeField] TMP_Text gameOverText;
@@ -57,8 +59,10 @@ public class Menus : MonoBehaviour
 
         if (nameInput)
             nameInput.characterLimit = maxNameLength;
-        if (exitButton && Application.platform == RuntimePlatform.WebGLPlayer)
-            exitButton.SetActive(false);
+
+        bool web = Application.platform == RuntimePlatform.WebGLPlayer;
+        if (exitButton) exitButton.SetActive(!web);
+        if (rulesButton) rulesButton.SetActive(web);
     }
 
     void Start()
@@ -138,6 +142,7 @@ public class Menus : MonoBehaviour
         if (howToPausedGame) game.SetPaused(true);
 
         Show(howToPanel);
+        if (howToCloseLabel) howToCloseLabel.text = playAfterHowTo ? "Play" : "Back";
         if (howToScroll) howToScroll.verticalNormalizedPosition = 1f;
 
         PlayerPrefs.SetInt(SeenHowToKey, 1);
