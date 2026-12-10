@@ -4415,14 +4415,20 @@ MonoBehaviour:
     -
     Don''t need a chip? Let it pass. It will come back.
 
+    
+
     - Finish blueprints
     in a row for a <color=#3B5DC9>streak bonus</color>.
 
-    - Wrong chip or empty
-    slot = tray dropped, streak lost.
+    
 
-    - The belt speeds up. If it fills up
-    completely, <color=#3B5DC9>game over</color>!
+    - Wrong chip
+    or empty slot = tray dropped, streak lost.
+
+    
+
+    - The belt speeds up.
+    If it fills up completely, <color=#3B5DC9>game over</color>!
 
     
 
@@ -5240,7 +5246,7 @@ MonoBehaviour:
   m_HandleRect: {fileID: 771875925}
   m_Direction: 2
   m_Value: 1
-  m_Size: 0.11605191
+  m_Size: 0.112147436
   m_NumberOfSteps: 0
   m_OnValueChanged:
     m_PersistentCalls:
