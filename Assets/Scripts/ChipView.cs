@@ -53,6 +53,7 @@ public class ChipView : MonoBehaviour
     {
         Vector3 localTarget = transform.localPosition;
         transform.position = worldFrom;
+        SetOnTop(true);
         StartCoroutine(FlyRoutine(worldFrom, localTarget, duration, arc));
     }
 
@@ -71,6 +72,7 @@ public class ChipView : MonoBehaviour
             yield return null;
         }
         transform.localPosition = localTarget;
+        SetOnTop(false);
     }
 
     public void Vanish(Vector3 drift, float duration, float delay = 0f) =>
